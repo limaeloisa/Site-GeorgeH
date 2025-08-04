@@ -1,2 +1,2 @@
 # Site-GeorgeH
-Primeiro repositório: Atividade - Autoria Web
+Meu primeiro repositório: Atividade - Autoria Web
